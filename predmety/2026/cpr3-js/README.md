@@ -52,6 +52,11 @@
 
 ### Kalendář
 
+**19.11.2026**
+- Pokračování v express.js
+- Middleware, error handler
+- Základ Typescriptu v express.js
+
 **12.11.2026**
 - Den otevřených dvěří
 - Základy express.js
