@@ -52,6 +52,10 @@
 
 ### Kalendář
 
+**26.11.2026**
+- Router - organizace route v express.js
+- Základy Nest.js
+
 **19.11.2026**
 - Pokračování v express.js
 - Middleware, error handler
