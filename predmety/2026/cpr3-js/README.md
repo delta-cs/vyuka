@@ -40,7 +40,7 @@
 - Structural patterns - Adapter, Decorator, Composite
 - Behavioral patterns - Observer, Iterator, Strategy
 - Základy Express.js
-  - A: Matouš, B: David
+  - A: Matouš (10.12.), B: David
 - Objektově-relační mapování (ORM), migrace
   - B: Jan
 - Architektura API - REST
