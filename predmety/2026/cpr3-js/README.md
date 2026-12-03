@@ -14,7 +14,7 @@
 | 6.    | TBD        | TBD                 | 4    |
 | 7.    | TBD        | TBD                 | 4    |
 | 8.    | TBD        | TBD                 | 4    |
-| 9.    | TBD        | TBD                 | 4    |
+| 9.    | 03.12.2026 | 16.12.2026 23:59:59 | 4    |
 | 10.   | TBD        | TBD                 | 4    |
 | 11.   | TBD        | TBD                 | 4    |
 | 12.   | TBD        | TBD                 | 4    |
@@ -118,3 +118,5 @@
 - [Verzovací systémy](./prezentace/01-verzovaci-systemy.pdf)
 - [Kolaborativní vývoj](./prezentace/02-kolaborativni-vyvoj.pdf)
 - [Základy JavaScriptu a JS před ES6](./prezentace/03-zaklady-javascriptu-a-js-pred-es6.pdf)
+- [Základy Express.js](./prezentace/13-express-js-zaklady.pdf)
+- [Express.js a TypeScript](./prezentace/14-express-js-typescript.pdf)
