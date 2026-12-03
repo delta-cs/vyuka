@@ -120,3 +120,4 @@
 - [Základy JavaScriptu a JS před ES6](./prezentace/03-zaklady-javascriptu-a-js-pred-es6.pdf)
 - [Základy Express.js](./prezentace/13-express-js-zaklady.pdf)
 - [Express.js a TypeScript](./prezentace/14-express-js-typescript.pdf)
+- [Docker](./prezentace/15-docker.pdf)
