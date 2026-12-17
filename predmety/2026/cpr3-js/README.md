@@ -44,7 +44,7 @@
 - Objektově-relační mapování (ORM), migrace
   - B: Jan
 - Architektura API - REST
-  - B: Vojtěch
+  - A: Filip, B: Vojtěch
 - Architektura API - GraphQL
 - - B: Lukáš J.
 - Continuous integration a continuous delivery (CI/CD)
