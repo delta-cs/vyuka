@@ -24,9 +24,9 @@
 | Kvíz  | Datum      | Bodů | Téma                                |
 |-------|------------|------|-------------------------------------|
 | 1.    | 01.10.26   | 5    | Git a kolaborativní vývoj           |
-| 2.    | TBD        | 10   | TBD                                 |
+| 2.    | 14.01.27   | 10   | Úvod do Javascriptu (před i po ES6) |
 | 3.    | TBD        | 10   | TBD                                 |
-| 4.    | TBD        | 10   | TBD                                 |
+| 4.    | 14.01.27   | 10   | Express.js, REST a Docker           |
 
 ### Témata na prezentace
 
